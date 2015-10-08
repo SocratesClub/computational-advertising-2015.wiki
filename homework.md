@@ -1,6 +1,6 @@
 
 
-#第一次课堂作业
+#第一次小组作业
 - 注册Github账号
 - Fork 课程代码仓库[computational-advertising](https://github.com/nju-teaching/computational-advertising/)
 - 下载并安装Github客户端 [https://desktop.github.com/](https://desktop.github.com/)
@@ -14,7 +14,8 @@
 - 回到自己的github仓库网页，检查提交结果。
 - 在自己的github仓库网页点击pull request将修改提交给nju-teaching/computational-advertising/
 
-#个人第一次课堂作业（每个人都需要提交）
+#第一次个人作业
+###每个人都需要提交
 - 在本地电脑中的computational-advertising文件夹当中，增加一个新文件夹，以自己的英文或汉语拼音名字命名，比如student2015
 - 下载安装R软件 [http://cran.r-project.org/](http://cran.r-project.org/)
 - 确保R软件安装完毕后，下载安装Rstudio。 [下载链接](https://www.rstudio.com/products/rstudio/download)
