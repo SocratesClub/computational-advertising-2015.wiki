@@ -1,0 +1,44 @@
+
+
+#第一次课堂作业
+
+- 注册Github账号
+- Fork 课程代码仓库[computational-advertising](https://github.com/data-journalism/djclass2015/)
+- 下载并安装Github客户端 [https://desktop.github.com/](https://desktop.github.com/)
+  - windows安装经验 http://jingyan.baidu.com/article/6b97984d9bd6ed1ca2b0bf07.html
+- 在客户端中点击左上方+号，Clone 自己在github上的数据仓库djclass2015
+- 在本地电脑中的djclass文件夹当中，增加一个新文件夹，以小组名字命名
+- 在文件夹当中创建markdown文件。
+  - 关于markdown的介绍 [https://en.wikipedia.org/wiki/Markdown](https://en.wikipedia.org/wiki/Markdown)
+- 在markdown文件中介绍小组成员名单，学号，各自擅长的数据新闻技巧、软件
+- 通过github客户端上传到自己的github仓库
+- 回到自己的github仓库网页，检查提交结果。
+- 在自己的github仓库网页点击pull request将修改提交给data-journalism/djclass2015
+
+#第二次课堂作业
+- 下载安装R软件 [http://cran.r-project.org/](http://cran.r-project.org/)
+- 确保R软件安装完毕后，下载安装Rstudio。 [下载链接](https://www.rstudio.com/products/rstudio/download)
+- 打开Rstudio， Rstudio-->File--->R script
+- 按ctrl+s（mac为command+s）命名并保存到本地github小组文件夹当中
+- 打开[http://tryr.codeschool.com/](http://tryr.codeschool.com/)完成练习，先完成**前四节**。
+- 每完成一个练习，复制代码到RSTUDIO的代码区域
+- 在Rstudio的代码窗口输入代码或写注释，例如文件头：
+```R
+# tryR
+# groupname
+# 20150924
+###########chapter1############
+
+1+1
+
+###########chapter2############
+# start chapter2 below
+
+```
+- 可以按ctrl+enter（mac为command+enter）执行一行代码，全部执行后，
+
+- 在Rstudio里File--->Compile Notebook
+
+- Rstudio会说Install Required Packages，按yes  同意安装，等候2分钟安装完毕，自动开始compile
+
+- 最后，将compile成的html和R代码一同上传到自己账号下的repo并pull request上交
