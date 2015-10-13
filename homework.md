@@ -9,7 +9,7 @@
 - 在本地电脑中的computational-advertising文件夹当中，增加一个新文件夹，以小组的英文或汉语拼音名字命名
 - 在文件夹当中创建markdown文件。
   - 关于markdown的介绍 [https://en.wikipedia.org/wiki/Markdown](https://en.wikipedia.org/wiki/Markdown)
-- 在markdown文件中介绍小组成员名单，学号，各自擅长的数据新闻技巧、软件
+- 在markdown文件中介绍小组成员名单，学号
 - 通过github客户端上传到自己的github仓库,例如group2015/computational-advertising/
 - 回到自己的github仓库网页，检查提交结果。
 - 在自己的github仓库网页点击pull request将修改提交给nju-teaching/computational-advertising/
