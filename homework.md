@@ -1,4 +1,13 @@
+#第二次个人作业
+- 打开[http://tryr.codeschool.com/](http://tryr.codeschool.com/)完成练习，先完成**前四节**。
+- 每完成一个练习，复制代码到RSTUDIO的代码区域
+- 在Rstudio的代码窗口输入代码或写注释，例如文件头：
+- 注意：文档名和路径名都尽量不要使用中文
+- 在6.3 loading data frames的学习中，要新建这两个文件"targets.csv" "infantry.txt"，新建之后你可以把这些数据放在任意一个文件夹，比如D盘里的名为data的文件夹，那么路径名就是："D:/data/targets.csv"， 读取文件就是：
 
+```R
+read.csv("C:/targets.csv") 
+```
 
 #第一次小组作业
 - 注册Github账号
