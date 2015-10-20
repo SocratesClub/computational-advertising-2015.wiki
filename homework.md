@@ -1,5 +1,5 @@
 #第二次个人作业
-- 打开[http://tryr.codeschool.com/](http://tryr.codeschool.com/)完成练习，先完成**前四节**。
+- 打开[http://tryr.codeschool.com/](http://tryr.codeschool.com/)完成练习，先完成**后四节**。
 - 每完成一个练习，复制代码到RSTUDIO的代码区域
 - 在Rstudio的代码窗口输入代码或写注释，例如文件头：
 - 注意：文档名和路径名都尽量不要使用中文
